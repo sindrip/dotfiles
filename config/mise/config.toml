@@ -5,5 +5,5 @@ python.uv_venv_auto = true
 
 [tools]
 # Global Node fallback; project version files can override it.
-node = "26.14.0"
-"npm:corepack" = "0.36.0"
+node = "26.15.0"
+"npm:corepack" = "0.37.0"
