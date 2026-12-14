@@ -2,9 +2,9 @@
 	name = Sindri P. Ingimundarson
 	useConfigOnly = true # No global email — forces explicit identity per context
 
-[includeIf "hasconfig:remote.*.url:git@github.com:corticph/**"]
+[includeIf "hasconfig:remote.*.url:git@github.com:dotcom-dev/**"]
 	path = work
-[includeIf "hasconfig:remote.*.url:https://github.com/corticph/**"]
+[includeIf "hasconfig:remote.*.url:https://github.com/dotcom-dev/**"]
 	path = work
 [includeIf "hasconfig:remote.*.url:git@github.com:cofixpoint/**"]
 	path = cofixpoint
