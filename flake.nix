@@ -6,6 +6,9 @@
     # No `follows` on purpose: overriding the overlay's nixpkgs would change
     # the derivation hash and miss its binary cache, forcing source builds.
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
+    # mise >= 2026.12.2 for TLS 1.3 on macOS (jdx/mise#16409), from the unmerged
+    # NixOS/nixpkgs#599762. Drop for plain `mise` once nixpkgs-unstable has it.
+    nixpkgs-mise.url = "github:NixOS/nixpkgs/f9694d36a0b4621399c7e37671e58b5c9e30a6f5";
     # tpm and tmux plugins, pinned here instead of cloned by tpm at runtime.
     # Inputs are a flat namespace (their second level is the input-spec
     # schema: url/flake/follows/...), so the grouping is in the name only.
@@ -151,7 +154,9 @@
               go_1_27
 
               # Toolchain and package managers
-              mise
+              # Tests off: some need /bin/ps, which is setuid and so can't run in
+              # darwin Nix builds.
+              (inputs.nixpkgs-mise.legacyPackages.${system}.mise.overrideAttrs { doCheck = false; })
               # Newer client for relative-worktree support; daemon stays system-managed.
               nixVersions.latest
               rustup
