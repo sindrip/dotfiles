@@ -8,7 +8,7 @@
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
     # mise >= 2026.12.2 for TLS 1.3 on macOS (jdx/mise#16409), from the unmerged
     # NixOS/nixpkgs#599762. Drop for plain `mise` once nixpkgs-unstable has it.
-    nixpkgs-mise.url = "github:NixOS/nixpkgs/f9694d36a0b4621399c7e37671e58b5c9e30a6f5";
+    nixpkgs-mise.url = "github:NixOS/nixpkgs/780580460cda8f691f6b2803eb727fa65c443b6d";
     # tpm and tmux plugins, pinned here instead of cloned by tpm at runtime.
     # Inputs are a flat namespace (their second level is the input-spec
     # schema: url/flake/follows/...), so the grouping is in the name only.
