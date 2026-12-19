@@ -1,6 +1,5 @@
 # Portable CLI tools live in the `tools` package in flake.nix. Homebrew is
 # kept for macOS integration and applications distributed as casks.
-brew "pam-reattach"
 cask "orbstack"
 cask "font-iosevka"
 cask "font-jetbrains-mono"
