@@ -1,12 +1,12 @@
 {
   "general": {
     "launcherShortcut": "cmd+space",
-    "showInMenuBar": true,
+    "showInMenuBar": false,
     "automaticallyCheckForUpdates": true,
     "popToRootSeconds": 0,
     "escapeKeyBehavior": "navigateBackOrClose",
     "autoSwitchInputSource": null,
-    "supportReminders": true,
+    "supportReminders": false,
     "language": "en"
   },
   "appearance": {
@@ -19,11 +19,7 @@
       "cards": [],
       "hidden": false,
       "hideTitles": false,
-      "zones": [
-        "Europe/London",
-        "Asia/Tokyo",
-        "America/New_York"
-      ]
+      "zones": []
     },
     "widgetFlight": null,
     "compactBarCommands": [
@@ -63,15 +59,15 @@
     "apps": {}
   },
   "systemSettings": {
-    "enabled": true,
+    "enabled": false,
     "panes": {}
   },
   "systemActions": {
-    "enabled": true,
+    "enabled": false,
     "actions": {}
   },
   "commands": {
-    "builtInEnabled": true,
+    "builtInEnabled": false,
     "builtIn": {},
     "enabled": false,
     "showInLauncher": true
@@ -138,7 +134,7 @@
     "commands": {}
   },
   "snippets": {
-    "showInLauncher": true,
+    "showInLauncher": false,
     "folder": null,
     "defaultAction": "paste",
     "commands": {}
@@ -206,7 +202,7 @@
     "commands": {}
   },
   "clipboard": {
-    "enabled": true,
+    "enabled": false,
     "retentionDays": 90,
     "defaultAction": "paste",
     "disabledApps": [
@@ -216,13 +212,13 @@
     "commands": {}
   },
   "emoji": {
-    "enabled": true,
+    "enabled": false,
     "skinTone": "none",
     "gridColumns": 8,
     "commands": {}
   },
   "calendar": {
-    "showInLauncher": true,
+    "showInLauncher": false,
     "launcherLimit": 5,
     "span": "todayAndTomorrow",
     "joinWindowMinutes": 5,
@@ -237,6 +233,6 @@
     "commands": {}
   },
   "extensions": {
-    "showInLauncher": true
+    "showInLauncher": false
   }
 }
