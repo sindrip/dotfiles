@@ -78,6 +78,11 @@ defaults("com.apple.finder", [
     "FXPreferredViewStyle": "Nlsv",
 ])
 
+// -- Tinycast: favorites live in prefs, not ~/.config/tinycast/settings.json --
+defaults("com.abueammar.tinycast", [
+    "favoriteApps": ["com.mitchellh.ghostty", "com.google.Chrome"],
+])
+
 // -- Fn key: do nothing --
 defaults("com.apple.HIToolbox", [
     "AppleFnUsageType": 0,

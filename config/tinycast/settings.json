@@ -56,18 +56,24 @@
       "/System/Library/CoreServices/Finder.app",
       "~/Applications"
     ],
-    "apps": {}
+    "apps": {
+      "com.mitchellh.ghostty": {
+        "shortcut": null,
+        "alias": "term",
+        "showInLauncher": true
+      }
+    }
   },
   "systemSettings": {
-    "enabled": false,
+    "enabled": true,
     "panes": {}
   },
   "systemActions": {
-    "enabled": false,
+    "enabled": true,
     "actions": {}
   },
   "commands": {
-    "builtInEnabled": false,
+    "builtInEnabled": true,
     "builtIn": {},
     "enabled": false,
     "showInLauncher": true
@@ -233,6 +239,6 @@
     "commands": {}
   },
   "extensions": {
-    "showInLauncher": false
+    "showInLauncher": true
   }
 }
