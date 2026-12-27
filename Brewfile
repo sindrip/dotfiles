@@ -1,5 +1,8 @@
 # Portable CLI tools live in the `tools` package in flake.nix. Homebrew is
 # kept for macOS integration and applications distributed as casks.
+# Exception: nixpkgs blocks ghcup (its toolchains cannot run on NixOS).
+brew "ghcup"
+
 cask "orbstack"
 cask "font-iosevka"
 cask "font-jetbrains-mono"
