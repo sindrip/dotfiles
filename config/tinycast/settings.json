@@ -237,8 +237,5 @@
     "menuBarHidesWhenEmpty": false,
     "hideCurrentEventAfterMinutes": "never",
     "commands": {}
-  },
-  "extensions": {
-    "showInLauncher": true
   }
 }
